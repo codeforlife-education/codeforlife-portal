@@ -1,6 +1,19 @@
 # CHANGELOG
 
 
+## v8.15.20 (2026-12-03)
+
+### Bug Fixes
+
+- Install latest package
+  ([`6ccfba5`](https://github.com/codeforlife-education/codeforlife-portal/commit/6ccfba5af89c6d8cb5ae39b4368d58d80878df8e))
+
+### Continuous Integration
+
+- Install latest RR
+  ([`79cfda7`](https://github.com/codeforlife-education/codeforlife-portal/commit/79cfda76747906d8745554b6f9a8af600928b1ae))
+
+
 ## v8.15.19 (2026-11-09)
 
 ### Bug Fixes
