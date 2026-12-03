@@ -1,6 +1,14 @@
 # CHANGELOG
 
 
+## v8.15.21 (2026-12-03)
+
+### Bug Fixes
+
+- Update analytics.txt
+  ([`cddd046`](https://github.com/codeforlife-education/codeforlife-portal/commit/cddd0463bb96ca565cf2e263a2bda31c1b62be30))
+
+
 ## v8.15.20 (2026-12-03)
 
 ### Bug Fixes
