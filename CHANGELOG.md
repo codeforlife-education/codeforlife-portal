@@ -1,6 +1,19 @@
 # CHANGELOG
 
 
+## v8.15.24 (2026-12-09)
+
+### Bug Fixes
+
+- Update analytics.txt date format
+  ([`2318b61`](https://github.com/codeforlife-education/codeforlife-portal/commit/2318b61ae20349e6985a509d3f763157e5f48d22))
+
+### Continuous Integration
+
+- Install latest RR
+  ([`864b1d9`](https://github.com/codeforlife-education/codeforlife-portal/commit/864b1d986d0a879c055a729484ab76a8d40cfac7))
+
+
 ## v8.15.23 (2026-12-09)
 
 ### Bug Fixes
