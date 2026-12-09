@@ -1,6 +1,19 @@
 # CHANGELOG
 
 
+## v8.15.22 (2026-12-09)
+
+### Bug Fixes
+
+- Update analytics.txt
+  ([`82fcf7f`](https://github.com/codeforlife-education/codeforlife-portal/commit/82fcf7f212a68323fd7a133b8f4d4366e0801583))
+
+### Continuous Integration
+
+- Latest RR
+  ([`9be283e`](https://github.com/codeforlife-education/codeforlife-portal/commit/9be283eb0627d86ccc0bc66c8e7172899584fd2b))
+
+
 ## v8.15.21 (2026-12-03)
 
 ### Bug Fixes
