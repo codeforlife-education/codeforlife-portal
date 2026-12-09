@@ -1,6 +1,14 @@
 # CHANGELOG
 
 
+## v8.15.23 (2026-12-09)
+
+### Bug Fixes
+
+- Bump version
+  ([`365a0ff`](https://github.com/codeforlife-education/codeforlife-portal/commit/365a0ff96712acd2ea325e599db13f93a35618d2))
+
+
 ## v8.15.22 (2026-12-09)
 
 ### Bug Fixes
