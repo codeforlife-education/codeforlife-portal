@@ -4,7 +4,7 @@ verify_ssl = true
 name = "pypi"
 
 [packages]
-codeforlife = "==1.0.10"
+codeforlife = "==1.0.11"
 # codeforlife = {file = "../../backend/package", editable = true}
 # codeforlife = {ref = "BRANCH_NAME_OR_COMMIT_SHA", git = "https://github.com/codeforlife-education/codeforlife-package-python.git"}
 django-classy-tags = "==4.1.0"
@@ -17,8 +17,8 @@ django-sekizai = "==4.1.0"
 django-treebeard = "==4.8.0"
 importlib-metadata = "==4.13.0"
 phonenumbers = "==8.12.12"
-pyyaml = "==6.0.2"
-reportlab = "==4.5.1"
+pyyaml = "==6.0.5"
+reportlab = "==5.1.3"
 requests-toolbelt = "==1.0.0"
 
 [dev-packages]
@@ -34,7 +34,7 @@ pytest-mock = "*"
 pytest-order = "*"
 pytest-xdist = "*"
 pyvirtualdisplay = "*"
-rapid-router = "==7.12.20"
+# rapid-router = "==7.12.20"
 # rapid-router = {file = "../rapid-router", editable = true}
 # rapid-router = {ref = "BRANCH_NAME_OR_COMMIT_SHA", git = "https://github.com/codeforlife-education/rapid-router.git"}
 responses = "==0.18.0"
