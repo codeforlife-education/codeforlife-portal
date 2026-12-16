@@ -1,6 +1,19 @@
 # CHANGELOG
 
 
+## v8.15.25 (2026-12-16)
+
+### Bug Fixes
+
+- Upgrade reportlab to 5.1.3
+  ([`05d71c5`](https://github.com/codeforlife-education/codeforlife-portal/commit/05d71c50713ca48306b99e3c478d2c818f99a532))
+
+### Continuous Integration
+
+- Install latest RR
+  ([`110a9b5`](https://github.com/codeforlife-education/codeforlife-portal/commit/110a9b52bb5d57a183aa1555f558a613861124a2))
+
+
 ## v8.15.24 (2026-12-09)
 
 ### Bug Fixes
